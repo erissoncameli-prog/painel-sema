@@ -2876,7 +2876,7 @@ function renderRoscas(){
   container.innerHTML=EIXOS.map((e,i)=>{
     const src=isAtiv?e.status_atividades:e.status_metas;
     const tot=Math.max(Object.values(src).reduce((a,b)=>a+b,0),1);
-    const concl=(src['Concluída']||0)+(src['Concluído']||0);
+    const concl=(src['Concluída']||0)+(src['Concluído']||0)+(src['Concluído com atraso']||0);
     const atr=src['Atrasada']||0;
     const pctConcl=Math.round(concl/tot*100);
     const cor=EIXO_CORES[i];
